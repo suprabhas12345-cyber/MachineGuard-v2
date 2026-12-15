@@ -1,0 +1,117 @@
+{
+  "model_name": "Gradient Boosting",
+  "dataset": "UCI AI4I 2020 Predictive Maintenance Dataset",
+  "target": "Machine failure",
+  "record_counts": {
+    "training": 7000,
+    "validation": 1500,
+    "test": 1500,
+    "total": 10000
+  },
+  "class_distribution": {
+    "overall": {
+      "0": 9661,
+      "1": 339
+    },
+    "training": {
+      "0": 6763,
+      "1": 237
+    },
+    "validation": {
+      "0": 1449,
+      "1": 51
+    },
+    "test": {
+      "0": 1449,
+      "1": 51
+    }
+  },
+  "validation_average_precision": 0.7276666301886017,
+  "selected_threshold": 0.26957282426320306,
+  "threshold_selection_rule": "Threshold maximizing validation-set F1 for the selected model",
+  "validation_f1": 0.7422680411872463,
+  "test_metrics": {
+    "precision": 0.711864406779661,
+    "recall": 0.8235294117647058,
+    "f1": 0.7636363636363637,
+    "roc_auc": 0.9642349693500589,
+    "average_precision": 0.8273011450489384
+  },
+  "confusion_matrix": {
+    "labels": [
+      "no_failure",
+      "failure"
+    ],
+    "rows_actual_columns_predicted": [
+      [
+        1432,
+        17
+      ],
+      [
+        9,
+        42
+      ]
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "num__Torque [Nm]",
+      "importance": 0.3660870694635926
+    },
+    {
+      "feature": "num__Tool wear [min]",
+      "importance": 0.16824342080624108
+    },
+    {
+      "feature": "num__Air temperature [K]",
+      "importance": 0.15510974874111194
+    },
+    {
+      "feature": "num__Rotational speed [rpm]",
+      "importance": 0.1513825818319696
+    },
+    {
+      "feature": "num__Process temperature [K]",
+      "importance": 0.13109682462195316
+    },
+    {
+      "feature": "cat__Type_L",
+      "importance": 0.028037017137461248
+    },
+    {
+      "feature": "cat__Type_M",
+      "importance": 4.333739767033176e-05
+    }
+  ],
+  "model_comparison": [
+    {
+      "model_name": "Gradient Boosting",
+      "validation_average_precision": 0.7276666301886017
+    },
+    {
+      "model_name": "Random Forest",
+      "validation_average_precision": 0.726618290349814
+    },
+    {
+      "model_name": "Decision Tree",
+      "validation_average_precision": 0.48604021935285135
+    },
+    {
+      "model_name": "Logistic Regression",
+      "validation_average_precision": 0.3567881073939153
+    },
+    {
+      "model_name": "Dummy Prior Baseline",
+      "validation_average_precision": 0.034
+    }
+  ],
+  "random_seed": 42,
+  "split_strategy": "Two-stage stratified random row split: 70% train, 15% validation, 15% test; random_state=42. This is not a chronological holdout.",
+  "package_versions": {
+    "python": "3.14.10",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "joblib": "1.6.0",
+    "streamlit": "1.68.0"
+  }
+}

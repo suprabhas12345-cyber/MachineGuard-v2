@@ -1,0 +1,27 @@
+{
+  "model_name": "Gradient Boosting",
+  "threshold": 0.26957282426320306,
+  "threshold_selection_rule": "Threshold maximizing validation-set F1 for the selected model",
+  "dataset": "UCI AI4I 2020 Predictive Maintenance Dataset",
+  "target": "Machine failure",
+  "input_features": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "numeric_features": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "categorical_features": [
+    "Type"
+  ],
+  "random_state": 42,
+  "split_strategy": "Two-stage stratified random row split: 70% train, 15% validation, 15% test; random_state=42. This is not a chronological holdout."
+}
